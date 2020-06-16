@@ -1,1 +1,1 @@
-Welcome to the infiai wiki!
+INFIAI数据系统使用文档
